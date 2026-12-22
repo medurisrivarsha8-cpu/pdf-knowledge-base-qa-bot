@@ -1,0 +1,5 @@
+filename,source_id,publication_date,allowed_audience,extraction_status
+library_rules.txt,LIB-001,2026-06-01,Students,success
+examination_faq.txt,EXM-002,2026-07-15,Students,success
+leave_policy.txt,LVE-003,2026-08-01,Students,success
+student_handbook.txt,HDB-004,2026-08-10,Students and staff,success

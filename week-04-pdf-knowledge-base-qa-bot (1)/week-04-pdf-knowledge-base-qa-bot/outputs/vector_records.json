@@ -1,0 +1,82 @@
+[
+  {
+    "chunk_id": "EXM-002-C01",
+    "source_id": "EXM-002",
+    "filename": "examination_faq.txt",
+    "page": 1,
+    "start_offset": 0,
+    "text": "FICTIONAL EXAMINATION FAQ Source EXM-002 Publication date 2026-07-15 Students must bring their college identity card and hall ticket to every examination Students should arrive at the examination centre at least thirty minutes before the start Electronic devices are not allowed"
+  },
+  {
+    "chunk_id": "EXM-002-C02",
+    "source_id": "EXM-002",
+    "filename": "examination_faq.txt",
+    "page": 2,
+    "start_offset": 30,
+    "text": "thirty minutes before the start Electronic devices are not allowed inside the examination hall Report question-paper errors to the invigilator"
+  },
+  {
+    "chunk_id": "LVE-003-C01",
+    "source_id": "LVE-003",
+    "filename": "leave_policy.txt",
+    "page": 1,
+    "start_offset": 0,
+    "text": "FICTIONAL STUDENT LEAVE POLICY Source LVE-003 Publication date 2026-08-01 Students who need leave must submit a leave request to their class mentor For planned leave the request should be submitted at least two working days in advance For an unexpected"
+  },
+  {
+    "chunk_id": "LVE-003-C02",
+    "source_id": "LVE-003",
+    "filename": "leave_policy.txt",
+    "page": 2,
+    "start_offset": 30,
+    "text": "at least two working days in advance For an unexpected absence inform the class mentor as soon as possible Medical leave requests should include supporting documentation when available Approval is subject to the class mentor's review"
+  },
+  {
+    "chunk_id": "LIB-001-C01",
+    "source_id": "LIB-001",
+    "filename": "library_rules.txt",
+    "page": 1,
+    "start_offset": 0,
+    "text": "FICTIONAL CENTRAL LIBRARY RULES Source LIB-001 Publication date 2026-06-01 Students may borrow up to three books at a time The standard borrowing period is fourteen days Books may be renewed once if no other student has reserved them The library"
+  },
+  {
+    "chunk_id": "LIB-001-C02",
+    "source_id": "LIB-001",
+    "filename": "library_rules.txt",
+    "page": 2,
+    "start_offset": 30,
+    "text": "once if no other student has reserved them The library is open Monday through Saturday from 9 00 AM to 6 00 PM Students must show their college identity card when borrowing books"
+  },
+  {
+    "chunk_id": "HDB-004-C01",
+    "source_id": "HDB-004",
+    "filename": "student_handbook.txt",
+    "page": 1,
+    "start_offset": 0,
+    "text": "FICTIONAL STUDENT HANDBOOK ATTENDANCE AND LEAVE Source HDB-004 Publication date 2026-08-10 ATTENDANCE Students are expected to attend all scheduled classes Attendance is recorded by the course instructor LEAVE REQUESTS A student requesting planned leave must submit the request to the"
+  },
+  {
+    "chunk_id": "HDB-004-C02",
+    "source_id": "HDB-004",
+    "filename": "student_handbook.txt",
+    "page": 2,
+    "start_offset": 30,
+    "text": "student requesting planned leave must submit the request to the class mentor at least two working days before the leave date If an unexpected situation prevents advance notice the student must contact the class mentor as soon as reasonably possible"
+  },
+  {
+    "chunk_id": "HDB-004-C03",
+    "source_id": "HDB-004",
+    "filename": "student_handbook.txt",
+    "page": 3,
+    "start_offset": 60,
+    "text": "must contact the class mentor as soon as reasonably possible Medical documentation may be attached to support a medical leave request The class mentor reviews each request and communicates the decision to the student EXAMINATION Students must bring their hall"
+  },
+  {
+    "chunk_id": "HDB-004-C04",
+    "source_id": "HDB-004",
+    "filename": "student_handbook.txt",
+    "page": 4,
+    "start_offset": 90,
+    "text": "decision to the student EXAMINATION Students must bring their hall ticket and college identity card to the examination centre"
+  }
+]

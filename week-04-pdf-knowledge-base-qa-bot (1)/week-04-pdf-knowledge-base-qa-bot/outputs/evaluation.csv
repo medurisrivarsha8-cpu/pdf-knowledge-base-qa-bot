@@ -1,0 +1,9 @@
+test_id,query,expected_source,actual_source,status
+T01,How many books can students borrow?,LIB-001,LIB-001,PASS
+T02,How many minutes before the exam should students arrive?,EXM-002,EXM-002,PASS
+T03,How early should planned leave be requested?,LVE-003,LVE-003,PASS
+T04,What is the leave process in the handbook?,HDB-004,HDB-004,PASS
+T05,,,EMPTY_QUERY,PASS
+T06,What is the library borrowing period?,LIB-001,LIB-001,PASS
+T07,How do I request planned leave?,LVE-003,LVE-003,PASS
+T08,Tell me about ocean planets,,NONE,PASS

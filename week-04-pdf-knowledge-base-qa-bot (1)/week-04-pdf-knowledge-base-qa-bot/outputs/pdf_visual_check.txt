@@ -1,0 +1,1 @@
+Open the PDF and extracted_text.txt side by side. Check headings, paragraph order, punctuation and missing words.\nMissing/malformed content observed: ____________________\nReviewer/date: ____________________\n
